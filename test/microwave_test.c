@@ -1,4 +1,4 @@
-//  gcc microwave_test.c ../day5/microwave.c ../helpers/sorted_vector.c && ./a.out
+//  gcc microwave_test.c ../day5/microwave.c && ./a.out
 #include<stdio.h>
 #include "test.h"
 #include "../day5/microwave.h"

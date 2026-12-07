@@ -136,7 +136,8 @@ Vector(int) CalculateAllAvailableNumbers(Vector(MicrowaveButton) microwave, Vect
     for(int valueIndex = 0; valueIndex< values.length; valueIndex +=1 ){
         for(int buttonIndex = 0; buttonIndex < microwave.length; buttonIndex +=1){
             int newValue = ApplyButton(microwave.array[buttonIndex], values.array[valueIndex], maxNumber);
-            sorted_vector_add(&result, newValue);
+            if(binary_search(result, newValue) == -1)
+                sorted_vector_add(result, newValue);
         }
     }
     return result;
