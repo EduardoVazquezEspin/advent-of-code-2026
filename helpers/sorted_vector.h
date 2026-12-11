@@ -30,10 +30,9 @@
         int _binary_search__result = -1; \
         while(_binary_search__min <= _binary_search__max && _binary_search__result == -1){\
             int _binary_search__mid = (_binary_search__min + _binary_search__max) / 2; \
-            int _binary_search__diff = projection(vector.array[_binary_search__mid]) - value; \
-            if(_binary_search__diff == 0) { \
+            if(projection(vector.array[_binary_search__mid]) == value) { \
                 _binary_search__result = _binary_search__mid; \
-            } else if (_binary_search__diff > 0){ \
+            } else if (projection(vector.array[_binary_search__mid]) > value){ \
                 _binary_search__max = _binary_search__mid - 1; \
             } else { \
                 _binary_search__min = _binary_search__mid + 1; \

@@ -20,16 +20,8 @@
         vector.array[vector.length] = element; \
         vector.length += 1; \
 
-typedef struct VectorInt{
-    int *array;
-    size_t length;
-    size_t capacity;
-} vector_int;
-
-typedef struct VectorChar{
-    char *array;
-    size_t length;
-    size_t capacity;
-} vector_char;
+DefineVector(int);
+DefineVector(char);
+DefineVector(size_t);
 
 #endif
